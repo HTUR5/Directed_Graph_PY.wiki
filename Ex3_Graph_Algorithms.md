@@ -1,7 +1,5 @@
 ### The Algorithms 
 
-Shortest path: we used the Dijkstra algorithem
-
 ## TSP:  
 we should find the shortest path that visits all the nodes in an given list . <br>
 We took the first node in the list, and checked what is the next node on the list for which he has the shortest path.  <br>
