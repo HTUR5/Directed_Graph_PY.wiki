@@ -1,5 +1,7 @@
-## Comparison of java implementation running time to python implementation running time .<br>
+## Comparison of java implementation running time to python implementation running time<br>
 in the last assignment we were required to implement same algorithms but in java, so now we can compare the running time of this algorithems: <br>
+
+the time in every cell is (x1,x2) when x1 is the running time in java and x2 is the running time in python <br>
 
 |                  | 1000 | 10000  | 100000 |
 | :---             |:---:|---: |:---:| 
